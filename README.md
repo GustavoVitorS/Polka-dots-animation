@@ -10,7 +10,7 @@ A JavaScript experiment by [Gustavo Vitor](https://github.com/GustavoVitorS). Do
 
 Click or tap anywhere to send a ring of light across the canvas. Each dot brightens as the ring reaches it. Try tapping two corners in quick succession to see the waves overlap.
 
-Press **Space** to pause or resume. If your device requests reduced motion, the scene starts paused.
+Press **Space** to pause or resume. The scene starts automatically.
 
 ## 🕰️ Original Version — V1
 

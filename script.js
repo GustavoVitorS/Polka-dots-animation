@@ -2,12 +2,11 @@
 
 const canvas = document.querySelector('#c');
 const ctx = canvas.getContext('2d');
-const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const tau = 2 * Math.PI;
 const colors = ['#00dbff','#ff2587','#9063ff','#00f4cb','#ff5b47','#446cff',
                 '#ed46ff','#ffad37','#19aaff','#a2ffbb','#ff3971','#703cff'];
 const dots = [], waves = [];
-let width, height, unit, frame, previous, time = 0, paused = motion.matches;
+let width, height, unit, frame, previous, time = 0, paused = false;
 const rand = Math.random;
 const clamp = (x, a, b) => Math.max(a, Math.min(x,b));
 
@@ -141,7 +140,6 @@ canvas.addEventListener('pointerdown',e=>{
 addEventListener('keydown',e=>{
   if (e.code==='Space' && !e.repeat) { e.preventDefault(); paused=!paused; sync(); }
 });
-motion.addEventListener('change',()=>{ paused=motion.matches; sync(); });
 document.addEventListener('visibilitychange',sync);
 addEventListener('resize',resize);
 resize();
